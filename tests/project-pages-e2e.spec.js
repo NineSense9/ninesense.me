@@ -22,9 +22,20 @@ for (const width of [1440, 768, 390, 320]) {
     else expect(second.y).toBeGreaterThan(first.y + first.height);
     const ops = await page.locator('.ops-case').boundingBox();
     expect(ops.y).toBeGreaterThan(second.y + second.height);
-    await expect(page.locator('#competitions img')).toHaveCount(4);
+    await expect(page.locator('#competitions img')).toHaveCount(5);
+    await expect(page.locator('#competitions')).toContainText('必须开辟的通路');
     for (const role of ['KIMI K3', 'ChatGPT', 'grok4.6 / grok4.7']) await expect(page.locator('.collab-strip')).toContainText(role);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    // Test clicking the featured ICPC award opens the lightbox with team name and closes cleanly
+    const icpcAward = page.locator('#competitions .award-photo.is-featured');
+    await icpcAward.scrollIntoViewIfNeeded();
+    await icpcAward.click();
+    const siteViewer = page.locator('#site-image-viewer');
+    await expect(siteViewer).toBeVisible();
+    await expect(siteViewer).toContainText('必须开辟的通路');
+    await expect(siteViewer.locator('img')).toHaveJSProperty('complete', true);
+    await page.keyboard.press('Escape');
+    await expect(siteViewer).not.toBeVisible();
     await cards.nth(0).click();
     await expect(page).toHaveURL(/\/projects\/veriflow\/$/);
     await page.getByRole('link', { name: 'GhostQA ↗', exact: true }).click();

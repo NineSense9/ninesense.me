@@ -1,6 +1,1017 @@
-.portfolio-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project-card{display:flex;flex-direction:column;position:relative;border:1px solid var(--line);padding:25px;background:var(--dark);color:var(--cream);transition:transform .25s,border-color .25s}.project-card:hover{transform:translateY(-4px);border-color:var(--amber)}.project-card .case-top{color:rgba(239,231,219,.5);font-size:9px}.project-card figure{margin:25px 0 26px;background:#0e0c0a;border:1px solid rgba(239,231,219,.14);aspect-ratio:2/1;overflow:hidden}.project-card figure img{width:100%;height:100%;object-fit:cover;object-position:center top;transition:transform .4s}.project-card:hover figure img{transform:scale(1.02)}.project-copy{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.project-copy h3{font-size:clamp(32px,3.5vw,53px);font-weight:500;line-height:1.05;margin:0 0 13px;letter-spacing:-.05em}.project-copy p{font-size:13px;line-height:1.8;color:rgba(239,231,219,.65);margin:0;max-width:370px}.project-arrow{display:grid;place-items:center;flex-shrink:0;width:43px;height:43px;border:1px solid #605440;border-radius:50%;font-size:22px;color:var(--amber)}.project-tags{display:flex;gap:8px;flex-wrap:wrap;margin:21px 0 0;color:#a89b88;font-size:9px;font-family:Consolas,monospace}.project-tags span{border:1px solid #4d4336;padding:4px 8px}.ops-case{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:25px;border:1px solid var(--line);background:rgba(246,241,234,.55)}.ops-case figure{margin:0;overflow:hidden;border:1px solid var(--line);background:#0b0d10}.ops-case img{width:100%;height:auto}.ops-case .case-top{margin:0 0 25px;font-size:8px}.ops-case h3{font-size:clamp(27px,3vw,43px);margin:0 0 18px;line-height:1.15;letter-spacing:-.05em}.ops-case p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}.ops-case .project-tags{color:var(--muted)}.ops-case .project-tags span{border-color:var(--line)}
-.competition-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px}.competition-card{position:relative;min-height:340px;padding:20px;border:1px solid var(--line);background:rgba(246,241,234,.55);overflow:hidden}.competition-card .case-copy h3{font-size:28px}.competition-card .case-copy p{font-size:10px}.competition-card .case-visual{height:190px}.competition-card .award-photo img{object-fit:contain}.competition-card .award-archive{gap:10px;padding:10px}.collab-strip{margin:0 0 34px;border:1px solid rgba(239,231,219,.18);display:grid;grid-template-columns:repeat(4,1fr);background:rgba(239,231,219,.025)}.collab-strip article{padding:22px;border-right:1px solid rgba(239,231,219,.18)}.collab-strip article:last-child{border:0}.collab-strip small{color:var(--amber);font-size:8px}.collab-strip h3{font-size:19px;font-weight:500;margin:9px 0 12px;letter-spacing:-.025em}.collab-strip p{margin:0;color:rgba(239,231,219,.5);font-size:10px;line-height:1.9}.other-workflows{margin:0 0 22px;color:rgba(239,231,219,.48);font-size:9px;letter-spacing:.08em}
-@media(max-width:1000px){.competition-grid{grid-template-columns:1fr}.competition-card{min-height:330px}.collab-strip{grid-template-columns:1fr 1fr}.collab-strip article:nth-child(2){border-right:0}.collab-strip article:nth-child(-n+2){border-bottom:1px solid rgba(239,231,219,.18)}}
-@media(max-width:700px){.portfolio-grid{grid-template-columns:1fr}.project-card{padding:20px}.project-card .case-top{font-size:8px}.project-copy h3{font-size:39px}.project-card figure{margin:20px 0}.ops-case{grid-template-columns:1fr;padding:20px;gap:24px}.ops-case .case-top{margin-bottom:17px}.project-copy{display:block;position:relative}.project-copy h3{padding-right:56px}.project-arrow{position:absolute;right:0;top:0}.project-copy p{font-size:12px;max-width:none}.collab-strip article{padding:18px}.collab-strip h3{font-size:16px}.competition-card .ccpc-identity{grid-template-columns:145px 1fr}.competition-card .award-archive{gap:6px;padding:8px}.competition-card .case-copy h3{font-size:27px}}
-@media(max-width:390px){.project-card .case-top{font-size:7px}.competition-card .ccpc-identity{grid-template-columns:123px 1fr;gap:12px;padding:12px}.competition-card .ccpc-lockup strong{font-size:29px}.competition-card .ccpc-profile b{font-size:20px}}
-@media(prefers-reduced-motion:reduce){.project-card,.project-card figure img{transition:none}.project-card:hover,.project-card:hover figure img{transform:none}}
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  border: 1px solid var(--line);
+  padding: 26px;
+  background: var(--dark);
+  color: var(--cream);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--amber);
+  box-shadow: 0 22px 48px rgba(18, 16, 14, .18);
+}
+
+.project-card .case-top {
+  color: rgba(239, 231, 219, .54);
+  font-size: 10.5px;
+}
+
+.project-card figure {
+  margin: 22px 0 24px;
+  background: #0e0c0a;
+  border: 1px solid rgba(239, 231, 219, .14);
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+}
+
+.project-card figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform .4s ease;
+}
+
+.project-card:hover figure img {
+  transform: scale(1.025);
+}
+
+.project-copy {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.project-copy h3 {
+  font-size: clamp(32px, 3.4vw, 50px);
+  font-weight: 550;
+  line-height: 1.05;
+  margin: 0 0 12px;
+  letter-spacing: -.045em;
+}
+
+.project-copy p {
+  font-size: 13.5px;
+  line-height: 1.78;
+  color: rgba(239, 231, 219, .7);
+  margin: 0;
+  max-width: 390px;
+}
+
+.project-arrow {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #605440;
+  border-radius: 50%;
+  font-size: 20px;
+  color: var(--amber);
+  transition: background .2s ease, border-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+.project-card:hover .project-arrow {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: var(--dark);
+  transform: translate(2px, -2px);
+}
+
+.project-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 22px 0 0;
+  color: #b4a795;
+  font-size: 10.5px;
+  font-family: var(--mono);
+}
+
+.project-tags span {
+  border: 1px solid #4d4336;
+  padding: 4px 9px;
+}
+
+/* 03 / Operations Agent card with lightbox zoom */
+.ops-case {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 32px;
+  align-items: center;
+  padding: 26px;
+  border: 1px solid var(--line);
+  background: rgba(246, 241, 234, .62);
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.ops-case:hover {
+  transform: translateY(-3px);
+  border-color: var(--amber);
+  box-shadow: 0 18px 42px rgba(55, 44, 31, .09);
+}
+
+.ops-case figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #0b0d10;
+}
+
+.ops-shot-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.ops-shot-btn:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.ops-shot-btn img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .42s ease, filter .35s ease;
+}
+
+.ops-shot-btn:hover img {
+  transform: scale(1.02);
+  filter: brightness(1.04);
+}
+
+.ops-shot-hint {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 5px 10px;
+  border: 1px solid rgba(239, 231, 219, .24);
+  background: rgba(18, 16, 14, .82);
+  color: var(--cream);
+  font-size: 10.5px;
+  letter-spacing: .06em;
+  backdrop-filter: blur(8px);
+  transition: border-color .2s ease, color .2s ease;
+}
+
+.ops-shot-btn:hover .ops-shot-hint {
+  border-color: var(--amber);
+  color: var(--amber);
+}
+
+.ops-case .case-top {
+  margin: 0 0 20px;
+  font-size: 10.5px;
+}
+
+.ops-case h3 {
+  font-size: clamp(27px, 2.9vw, 40px);
+  margin: 0 0 14px;
+  line-height: 1.15;
+  letter-spacing: -.045em;
+}
+
+.ops-case p {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.85;
+  margin: 0;
+}
+
+.ops-case .project-tags {
+  color: var(--muted);
+}
+
+.ops-case .project-tags span {
+  border-color: var(--line);
+}
+
+/* =========================================================
+   COMPETITIONS — Scheme A: Dual ICPC × CCPC + Featured ICPC Gallery
+   ========================================================= */
+.competition-grid {
+  display: grid;
+  grid-template-columns: minmax(320px, .72fr) 1.28fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.competition-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: rgba(246, 241, 234, .6);
+  overflow: hidden;
+  transition: border-color .25s ease;
+}
+
+.competition-card:hover {
+  border-color: rgba(149, 96, 45, .48);
+}
+
+.competition-card .case-top {
+  font-size: 10.5px;
+}
+
+.competition-copy h3 {
+  margin: 0;
+  font-size: clamp(24px, 2.2vw, 31px);
+  line-height: 1.12;
+  letter-spacing: -.04em;
+}
+
+.competition-copy p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Left Card: ICPC × CCPC Dual Identity */
+.contest-identity-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  background: rgba(235, 229, 220, .44);
+}
+
+.contest-emblems {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.contest-ledger {
+  margin: 0;
+  padding: 12px 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 4px;
+}
+
+.contest-ledger button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 58px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  cursor: zoom-in;
+  transition: background .18s ease, border-color .18s ease;
+}
+
+.contest-ledger button:hover {
+  background: rgba(246, 241, 234, .82);
+  border-color: rgba(149, 96, 45, .32);
+}
+
+.contest-ledger button:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 1px;
+}
+
+.contest-ledger li.is-highlight button {
+  background: rgba(201, 145, 77, .12);
+  border-color: rgba(149, 96, 45, .34);
+}
+
+.contest-ledger time {
+  color: var(--muted);
+  font-size: 10.5px;
+  letter-spacing: .04em;
+}
+
+.contest-ledger li.is-highlight time {
+  color: var(--amber-deep);
+  font-weight: 700;
+}
+
+.contest-ledger .ledger-name {
+  font-size: 12px;
+  font-weight: 550;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.contest-ledger .ledger-award {
+  color: var(--amber-deep);
+  font-size: 10.5px;
+  font-weight: 650;
+  letter-spacing: .04em;
+}
+
+.emblem-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid rgba(24, 22, 19, .12);
+  background: rgba(246, 241, 234, .64);
+}
+
+.emblem-item.is-icpc {
+  border-color: rgba(149, 96, 45, .36);
+  background: linear-gradient(155deg, rgba(201, 145, 77, .12), rgba(246, 241, 234, .75));
+}
+
+.emblem-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.emblem-wordmark {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.emblem-wordmark strong {
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: -.06em;
+  color: var(--ink);
+}
+
+.emblem-wordmark small {
+  margin-top: 5px;
+  color: var(--amber-deep);
+  font-size: 9.5px;
+  letter-spacing: .1em;
+}
+
+.emblem-desc {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Minimal ICPC 3-block + balloon geometric mark */
+.icpc-mark {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  width: 54px;
+  height: 46px;
+  flex-shrink: 0;
+  padding-bottom: 2px;
+}
+
+.icpc-mark i {
+  display: block;
+  width: 15px;
+  height: 15px;
+  border-radius: 3.5px;
+  position: relative;
+}
+
+.icpc-mark i:nth-child(1) {
+  background: #2563a8;
+}
+
+.icpc-mark i:nth-child(2) {
+  background: #c97b32;
+}
+
+.icpc-mark i:nth-child(3) {
+  background: #c83f3a;
+}
+
+.icpc-mark i:nth-child(3)::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  width: 11px;
+  height: 14px;
+  transform: translateX(-50%);
+  border: 1.8px solid #c83f3a;
+  border-radius: 50% 50% 48% 48% / 44% 44% 56% 56%;
+}
+
+.icpc-mark i:nth-child(3)::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 15px;
+  width: 1.5px;
+  height: 4px;
+  transform: translateX(-50%);
+  background: #c83f3a;
+}
+
+/* CCPC 4-ring compact mark */
+.ccpc-rings--compact {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
+.ccpc-rings--compact i {
+  width: 21px;
+  height: 21px;
+  border-width: 3px;
+}
+
+.ccpc-rings--compact i:nth-child(1) { left: 12.5px; top: 0; }
+.ccpc-rings--compact i:nth-child(2) { left: 0; top: 12.5px; }
+.ccpc-rings--compact i:nth-child(3) { right: 0; top: 12.5px; }
+.ccpc-rings--compact i:nth-child(4) { left: 12.5px; bottom: 0; }
+
+.contest-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.contest-stat {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  background: rgba(246, 241, 234, .5);
+}
+
+.contest-stat small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .1em;
+}
+
+.contest-stat strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -.01em;
+}
+
+.contest-stat.is-team strong {
+  color: var(--amber-deep);
+}
+
+.contest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.contest-tags span {
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10.5px;
+  letter-spacing: .06em;
+  background: rgba(246, 241, 234, .45);
+}
+
+/* Right Card: Scheme A — Featured ICPC Plaque + 2×2 CCPC Archive */
+.award-archive--featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px;
+  background: #171411;
+  border: 1px solid rgba(24, 22, 19, .2);
+}
+
+.award-subgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.award-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border: 1px solid rgba(239, 231, 219, .16);
+  background: #221d17;
+  cursor: zoom-in;
+  text-align: left;
+  transition: border-color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.award-photo:hover {
+  border-color: var(--amber);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .38);
+}
+
+.award-photo:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.award-photo.is-featured {
+  border-color: rgba(201, 145, 77, .55);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, .42);
+}
+
+.award-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .42s ease, filter .35s ease;
+}
+
+.award-photo:hover img {
+  transform: scale(1.035);
+  filter: brightness(1.06);
+}
+
+.award-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  padding: 4px 9px;
+  border: 1px solid rgba(201, 145, 77, .62);
+  background: rgba(18, 16, 14, .82);
+  color: #ecc086;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  backdrop-filter: blur(8px);
+}
+
+.award-zoom {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(239, 231, 219, .24);
+  border-radius: 50%;
+  background: rgba(18, 16, 14, .72);
+  color: rgba(239, 231, 219, .86);
+  font-size: 12px;
+  opacity: .72;
+  transition: opacity .2s ease, border-color .2s ease, color .2s ease, background .2s ease;
+}
+
+.award-photo:hover .award-zoom {
+  opacity: 1;
+  border-color: var(--amber);
+  background: var(--amber);
+  color: var(--dark);
+}
+
+.award-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: 22px 10px 8px;
+  background: linear-gradient(180deg, transparent 0%, rgba(16, 14, 12, .72) 45%, rgba(16, 14, 12, .94) 100%);
+  color: var(--cream);
+  text-align: center;
+}
+
+.award-caption strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1.3;
+}
+
+.award-photo.is-featured .award-caption {
+  padding: 28px 14px 12px;
+  text-align: left;
+}
+
+.award-photo.is-featured .award-caption strong {
+  font-size: 14px;
+  color: #f6efe4;
+}
+
+.award-photo.is-featured .award-caption small {
+  display: block;
+  margin-top: 3px;
+  color: #dfbe90;
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+
+/* =========================================================
+   HOW I BUILD — Collab strip
+   ========================================================= */
+.collab-strip {
+  margin: 0 0 34px;
+  border: 1px solid rgba(239, 231, 219, .18);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: rgba(239, 231, 219, .025);
+}
+
+.collab-strip article {
+  padding: 22px;
+  border-right: 1px solid rgba(239, 231, 219, .18);
+}
+
+.collab-strip article:last-child {
+  border: 0;
+}
+
+.collab-strip small {
+  color: var(--amber);
+  font-size: 10.5px;
+  letter-spacing: .1em;
+}
+
+.collab-strip h3 {
+  font-size: 20px;
+  font-weight: 550;
+  margin: 9px 0 10px;
+  letter-spacing: -.025em;
+}
+
+.collab-strip p {
+  margin: 0;
+  color: rgba(239, 231, 219, .62);
+  font-size: 12.5px;
+  line-height: 1.78;
+}
+
+.other-workflows {
+  margin: 0 0 22px;
+  color: rgba(239, 231, 219, .54);
+  font-size: 11px;
+  letter-spacing: .1em;
+}
+
+/* =========================================================
+   UNIFIED IMAGE VIEWER LIGHTBOX (<dialog id="site-image-viewer">)
+   ========================================================= */
+html.site-viewer-open {
+  overflow: hidden;
+}
+
+#site-image-viewer {
+  width: min(960px, 94vw);
+  max-width: 94vw;
+  max-height: 92vh;
+  padding: 20px 22px;
+  border: 1px solid rgba(201, 145, 77, .42);
+  background: #14120f;
+  color: var(--cream);
+  box-shadow: 0 32px 96px rgba(0, 0, 0, .68);
+  overflow: auto;
+}
+
+#site-image-viewer::backdrop {
+  background: rgba(12, 10, 8, .88);
+  backdrop-filter: blur(8px);
+}
+
+.viewer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(239, 231, 219, .12);
+}
+
+.viewer-kicker {
+  color: var(--amber);
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+
+.viewer-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.viewer-counter {
+  color: rgba(239, 231, 219, .58);
+  font-size: 11px;
+  letter-spacing: .1em;
+}
+
+.viewer-close {
+  padding: 6px 14px;
+  border: 1px solid rgba(239, 231, 219, .28);
+  background: transparent;
+  color: var(--cream);
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color .2s ease, background .2s ease, color .2s ease;
+}
+
+.viewer-close:hover {
+  border-color: var(--amber);
+  background: var(--amber);
+  color: var(--dark);
+}
+
+.viewer-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 18px 0 16px;
+  min-height: 240px;
+  background: #0b0a08;
+  border: 1px solid rgba(239, 231, 219, .1);
+  padding: 12px;
+}
+
+.viewer-stage img {
+  display: block;
+  max-width: 100%;
+  max-height: 66vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.viewer-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(239, 231, 219, .24);
+  border-radius: 50%;
+  background: rgba(18, 16, 14, .82);
+  color: var(--cream);
+  font-size: 18px;
+  cursor: pointer;
+  transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+
+.viewer-nav:hover {
+  border-color: var(--amber);
+  background: var(--amber);
+  color: var(--dark);
+}
+
+.viewer-nav.prev { left: 14px; }
+.viewer-nav.next { right: 14px; }
+.viewer-nav[hidden] { display: none; }
+
+.viewer-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.viewer-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.viewer-caption {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(239, 231, 219, .68);
+}
+
+/* =========================================================
+   RESTRAINED SCROLL REVEAL (uses independent `translate` so hover `transform` never conflicts)
+   ========================================================= */
+html.has-reveal-js .reveal {
+  opacity: 0;
+  translate: 0 16px;
+  transition: opacity .52s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms), translate .52s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms);
+}
+
+html.has-reveal-js .reveal.is-revealed {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* =========================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 1080px) {
+  .competition-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contest-emblems {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .collab-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .collab-strip article:nth-child(2) {
+    border-right: 0;
+  }
+
+  .collab-strip article:nth-child(-n+2) {
+    border-bottom: 1px solid rgba(239, 231, 219, .18);
+  }
+}
+
+@media (max-width: 700px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+
+  .project-card .case-top {
+    font-size: 10px;
+  }
+
+  .project-copy {
+    display: block;
+    position: relative;
+  }
+
+  .project-copy h3 {
+    font-size: 36px;
+    padding-right: 54px;
+  }
+
+  .project-card figure {
+    margin: 18px 0 20px;
+  }
+
+  .project-arrow {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .project-copy p {
+    font-size: 13px;
+    max-width: none;
+  }
+
+  .ops-case {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 22px;
+  }
+
+  .ops-case .case-top {
+    margin-bottom: 14px;
+  }
+
+  .competition-card {
+    padding: 18px;
+    gap: 16px;
+  }
+
+  .contest-identity-box {
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .contest-emblems {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-bottom: 14px;
+  }
+
+  .contest-meta-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  /* Mobile Award Gallery: Featured ICPC full-width + 2×2 CCPC grid below */
+  .award-archive--featured {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .award-subgrid {
+    gap: 8px;
+  }
+
+  .award-caption strong {
+    font-size: 10.5px;
+  }
+
+  .collab-strip article {
+    padding: 18px;
+  }
+
+  .collab-strip h3 {
+    font-size: 17px;
+  }
+
+  #site-image-viewer {
+    width: 96vw;
+    max-width: 96vw;
+    padding: 14px;
+  }
+
+  .viewer-nav {
+    width: 34px;
+    height: 34px;
+    font-size: 15px;
+  }
+
+  .viewer-nav.prev { left: 8px; }
+  .viewer-nav.next { right: 8px; }
+}
+
+@media (max-width: 390px) {
+  .project-card .case-top,
+  .ops-case .case-top,
+  .competition-card .case-top {
+    font-size: 9.5px;
+  }
+
+  .emblem-wordmark strong {
+    font-size: 23px;
+  }
+
+  .ops-shot-hint {
+    font-size: 9.5px;
+    padding: 4px 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .project-card figure img,
+  .ops-case,
+  .ops-shot-btn img,
+  .award-photo,
+  .award-photo img {
+    transition: none;
+  }
+
+  .project-card:hover,
+  .project-card:hover figure img,
+  .ops-case:hover,
+  .ops-shot-btn:hover img,
+  .award-photo:hover,
+  .award-photo:hover img {
+    transform: none;
+  }
+
+  html.has-reveal-js .reveal {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}

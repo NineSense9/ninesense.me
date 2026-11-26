@@ -30,7 +30,8 @@ test('homepage selects real projects and preserves competition evidence', () => 
   assert.ok(html.includes('href="./projects/veriflow/"'));
   assert.ok(html.includes('href="./projects/ghostqa/"'));
   assert.ok(html.includes('id="competitions"'));
-  for (const year of ['award-ccpc-invitational-2026.jpg', 'award-ccpc-northeast-2026.jpg', 'award-liaoning-2025.jpg', 'award-liaoning-2024.jpg']) assert.ok(html.includes(year));
+  for (const year of ['award-icpc-liaoning-2026.jpg', 'award-ccpc-invitational-2026.jpg', 'award-ccpc-northeast-2026.jpg', 'award-liaoning-2025.jpg', 'award-liaoning-2024.jpg']) assert.ok(html.includes(year));
+  assert.ok(html.includes('必须开辟的通路'));
   assert.ok(html.includes('KIMI K3') && html.includes('grok4.7'));
   assert.doesNotMatch(html, /github\.com\/NineSense9\/(?:GhostQA|Veriflow)|(?:\d{1,3}\.){3}\d{1,3}/i);
 });
