@@ -4,18 +4,24 @@
   const form = document.querySelector("#guestbook-form");
   const content = document.querySelector("#content");
   const counter = document.querySelector("#content-counter");
+  const counterWrap = document.querySelector("#counter-wrap");
   const statusRegion = document.querySelector("#form-status");
   const privacyNote = document.querySelector("#privacy-note");
   const feed = document.querySelector("#message-feed");
+  const feedCount = document.querySelector("#feed-count");
+  const filterButtons = Array.from(document.querySelectorAll(".filter-pill"));
   const loadMore = document.querySelector("#load-more");
   const submitButton = form.querySelector("button[type='submit']");
   const fields = ["nickname", "contact", "content"];
+  const DRAFT_KEY = "ninesense_guestbook_draft_v1";
 
   let formStartedAt = Date.now() / 1000;
   let idempotencyKey = createIdempotencyKey();
   let nextCursor = null;
   let feedController = null;
   let feedLoading = false;
+  let loadedMessages = [];
+  let activeFilter = "all";
 
   function initBlurTitle() {
     const title = document.querySelector("[data-blur-title]");
@@ -76,6 +82,50 @@
     return form.elements.kind.value;
   }
 
+  function saveDraft() {
+    try {
+      const draft = {
+        kind: selectedKind(),
+        nickname: form.elements.nickname.value,
+        content: content.value
+      };
+      if (!draft.nickname && !draft.content) {
+        sessionStorage.removeItem(DRAFT_KEY);
+      } else {
+        sessionStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+      }
+    } catch {
+      // Ignore storage access restrictions.
+    }
+  }
+
+  function restoreDraft() {
+    try {
+      const raw = sessionStorage.getItem(DRAFT_KEY);
+      if (!raw) return;
+      const draft = JSON.parse(raw);
+      if (draft.kind === "private" || draft.kind === "public") {
+        form.elements.kind.value = draft.kind;
+      }
+      if (typeof draft.nickname === "string" && !form.elements.nickname.value) {
+        form.elements.nickname.value = draft.nickname.slice(0, 24);
+      }
+      if (typeof draft.content === "string" && !content.value) {
+        content.value = draft.content.slice(0, 500);
+      }
+    } catch {
+      // Ignore malformed draft data.
+    }
+  }
+
+  function clearDraft() {
+    try {
+      sessionStorage.removeItem(DRAFT_KEY);
+    } catch {
+      // Ignore storage errors.
+    }
+  }
+
   function updatePrivacyNote() {
     privacyNote.textContent = selectedKind() === "private"
       ? "这条内容只会出现在我的管理后台，不会被公开。联系方式也只对我可见。"
@@ -83,7 +133,12 @@
   }
 
   function updateCounter() {
-    counter.textContent = String(Array.from(content.value).length);
+    const length = Array.from(content.value).length;
+    counter.textContent = String(length);
+    if (counterWrap) {
+      counterWrap.classList.toggle("is-warn", length >= 420 && length < 485);
+      counterWrap.classList.toggle("is-limit", length >= 485);
+    }
   }
 
   function setStatus(message, type = "") {
@@ -159,6 +214,7 @@
 
       const wasPrivate = payload.kind === "private";
       content.value = "";
+      clearDraft();
       updateCounter();
       idempotencyKey = createIdempotencyKey();
       formStartedAt = Date.now() / 1000;
@@ -180,6 +236,29 @@
     element.className = className;
     element.textContent = value;
     return element;
+  }
+
+  function renderSkeletons(count = 3) {
+    const fragment = document.createDocumentFragment();
+    for (let i = 0; i < count; i += 1) {
+      const card = document.createElement("div");
+      card.className = "message-skeleton";
+      card.setAttribute("aria-hidden", "true");
+      const avatar = document.createElement("div");
+      avatar.className = "skeleton-avatar";
+      const lines = document.createElement("div");
+      lines.className = "skeleton-lines";
+      const l1 = document.createElement("div");
+      l1.className = "skeleton-line short";
+      const l2 = document.createElement("div");
+      l2.className = "skeleton-line long";
+      const l3 = document.createElement("div");
+      l3.className = "skeleton-line medium";
+      lines.append(l1, l2, l3);
+      card.append(avatar, lines);
+      fragment.append(card);
+    }
+    feed.replaceChildren(fragment);
   }
 
   function renderMessage(message) {
@@ -214,14 +293,42 @@
     return article;
   }
 
-  function renderEmptyState(message = "还没有公开留言") {
+  function renderEmptyState(
+    message = "还没有公开留言",
+    subtext = "如果愿意，你可以成为第一个在这里留下文字的人。"
+  ) {
     const empty = document.createElement("div");
     empty.className = "empty-state";
     empty.append(
       createTextElement("strong", "", message),
-      createTextElement("span", "", "如果愿意，你可以成为第一个在这里留下文字的人。")
+      createTextElement("span", "", subtext)
     );
     feed.replaceChildren(empty);
+  }
+
+  function renderFeed() {
+    const visible = activeFilter === "replied"
+      ? loadedMessages.filter(item => Boolean(item.reply))
+      : loadedMessages;
+
+    if (feedCount) {
+      feedCount.textContent = activeFilter === "replied"
+        ? `含回复 ${visible.length} / 已加载 ${loadedMessages.length} 条`
+        : `已加载 ${loadedMessages.length} 条`;
+    }
+
+    if (loadedMessages.length === 0) {
+      renderEmptyState();
+      return;
+    }
+    if (visible.length === 0) {
+      renderEmptyState("当前筛选下还没有留言", "可以切回「全部公开」查看全部已展示留言，或点击下方加载更多。");
+      return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    visible.forEach(message => fragment.append(renderMessage(message)));
+    feed.replaceChildren(fragment);
   }
 
   async function loadMessages({ append = false } = {}) {
@@ -232,6 +339,7 @@
       feedController?.abort();
       feedController = new AbortController();
       feed.setAttribute("aria-busy", "true");
+      renderSkeletons(3);
     }
 
     try {
@@ -242,13 +350,15 @@
       });
       if (!response.ok) throw new Error("留言暂时没有加载出来。");
       const result = await response.json();
-      if (!append) feed.replaceChildren();
-      result.items.forEach(message => feed.append(renderMessage(message)));
+      loadedMessages = append ? loadedMessages.concat(result.items) : result.items.slice();
       nextCursor = result.next_cursor;
       loadMore.hidden = !nextCursor;
-      if (!append && result.items.length === 0) renderEmptyState();
+      renderFeed();
     } catch (error) {
-      if (error.name !== "AbortError") renderEmptyState("留言暂时没有加载出来");
+      if (error.name !== "AbortError") {
+        if (feedCount) feedCount.textContent = "加载失败";
+        renderEmptyState("留言暂时没有加载出来");
+      }
     } finally {
       feedLoading = false;
       loadMore.disabled = false;
@@ -257,17 +367,41 @@
   }
 
   form.addEventListener("submit", submitMessage);
+  content.addEventListener("keydown", event => {
+    if ((event.ctrlKey || event.metaKey) && event.key === "Enter" && !submitButton.disabled) {
+      event.preventDefault();
+      form.requestSubmit();
+    }
+  });
   form.addEventListener("input", event => {
     if (event.target === content) updateCounter();
     if (fields.includes(event.target.name)) {
       event.target.removeAttribute("aria-invalid");
       document.querySelector(`#${event.target.name}-error`).textContent = "";
     }
+    if (event.target.name === "nickname" || event.target.name === "content") {
+      saveDraft();
+    }
   });
-  form.elements.kind.forEach(input => input.addEventListener("change", updatePrivacyNote));
+  form.elements.kind.forEach(input => input.addEventListener("change", () => {
+    updatePrivacyNote();
+    saveDraft();
+  }));
+  filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      activeFilter = button.dataset.filter || "all";
+      filterButtons.forEach(item => {
+        const isCurrent = item === button;
+        item.classList.toggle("is-active", isCurrent);
+        item.setAttribute("aria-pressed", String(isCurrent));
+      });
+      renderFeed();
+    });
+  });
   loadMore.addEventListener("click", () => loadMessages({ append: true }));
 
   initBlurTitle();
+  restoreDraft();
   updateCounter();
   updatePrivacyNote();
   loadMessages();

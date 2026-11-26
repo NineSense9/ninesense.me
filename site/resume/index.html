@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个人档案与可打印总览 · NineSense</title>
+  <meta name="description" content="NineSense 个人工程项目、算法竞赛奖项（ICPC / CCPC）与 Agent 协作开发总览，支持浏览器一键打印或导出 A4 PDF。">
+  <meta name="theme-color" content="#ebe5dc">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ninesense.me/resume/">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="NineSense">
+  <meta property="og:title" content="个人档案与可打印总览 · NineSense">
+  <meta property="og:description" content="后端开发、算法竞赛（首块 ICPC 铜奖 · 队名「必须开辟的通路」）、Agent 协作开发与国产化适配。">
+  <meta property="og:url" content="https://ninesense.me/resume/">
+  <meta property="og:image" content="https://ninesense.me/assets/og-cover.jpg">
+  <link rel="icon" href="/assets/avatar-qq.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="./resume.css?v=20261126">
+</head>
+<body>
+  <header class="resume-toolbar">
+    <div class="resume-toolbar-inner">
+      <div class="toolbar-left">
+        <a class="toolbar-brand" href="/">NineSense</a>
+        <a class="toolbar-link" href="/">返回主页</a>
+        <a class="toolbar-link hide-xs" href="/#work">项目案例</a>
+        <a class="toolbar-link hide-xs" href="/guestbook/">留言联系</a>
+      </div>
+      <div class="toolbar-actions">
+        <button class="print-btn" type="button" id="print-resume">打印 / 导出 PDF ↗</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="resume-wrap">
+    <article class="resume-sheet">
+      <header class="sheet-header">
+        <div>
+          <p class="sheet-eyebrow">PERSONAL ARCHIVE · PRINTABLE PROFILE</p>
+          <h1>NineSense</h1>
+          <p class="sheet-role">后端开发 · 算法竞赛 · Agent 协作开发 · 国产化环境适配</p>
+        </div>
+        <ul class="sheet-links">
+          <li><a href="https://ninesense.me/">ninesense.me</a></li>
+          <li><a href="https://github.com/NineSense9" target="_blank" rel="noopener noreferrer">github.com/NineSense9</a></li>
+          <li><a href="https://gitee.com/ninesense" target="_blank" rel="noopener noreferrer">gitee.com/ninesense</a></li>
+          <li><a href="https://ninesense.me/guestbook/">ninesense.me/guestbook/</a></li>
+        </ul>
+      </header>
+
+      <p class="sheet-summary">
+        主攻后端业务系统、算法竞赛与 AI Agent 协作工程实践。注重把需求拆清、由多 Agent 协同落地的完整交付闭环——覆盖架构设计、约束验证、国产化环境适配、自动化测试与部署上线。
+      </p>
+
+      <section class="sheet-section" aria-labelledby="sec-projects">
+        <div class="sheet-section-head">
+          <h2 id="sec-projects">代表项目与交付实践</h2>
+          <span>SELECTED WORK</span>
+        </div>
+        <div class="project-list">
+          <div class="project-item">
+            <div class="project-item-head">
+              <h3><a href="/projects/veriflow/">VeriFlow — AI 出题流程验证工作台</a></h3>
+              <span class="project-meta">外包开发交付 · Next.js / FastAPI / Workflow IR / Docker Sandbox</span>
+            </div>
+            <p>面向算法题出题质检与训练测评场景，将流程表示为可检查的统一规格，实现缺陷定位、受约束修复与沙箱复验闭环。</p>
+            <ul class="project-bullets">
+              <li>本人主导思路与方向，统筹信息收集、系统结构设计与多 Agent 协作落地，交付完整工作台与部署文档。</li>
+              <li>分离静态结构检查与运行轨迹验证，补丁候选须经过约束门禁与回归复验方可放行。</li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <div class="project-item-head">
+              <h3><a href="/projects/ghostqa/">GhostQA — 自主探索式 Web 测试系统</a></h3>
+              <span class="project-meta">外包开发交付 · Python / Playwright / FastAPI / State Graph / ddmin</span>
+            </div>
+            <p>在真实浏览器中依据业务规格与动作预算执行自主探索，通过状态图记录路径、独立重放确认异常并输出可复查缺陷报告。</p>
+            <ul class="project-bullets">
+              <li>模型参与候选排序、程序规则负责异常判定；无模型配置下程序评分路径仍可稳定运行。</li>
+              <li>引入缺陷指纹校验与 ddmin 复现路径缩短机制，清晰区分已确认、重放失败与未完成状态。</li>
+            </ul>
+          </div>
+
+          <div class="project-item">
+            <div class="project-item-head">
+              <h3>安全智能运维 Agent（KySe）</h3>
+              <span class="project-meta">国产化适配交付 · 麒麟 V11 / LoongArch / B/S 架构 / 离线部署</span>
+            </div>
+            <p>围绕风险审批、受控执行与全链路审计组织运维工作流，在国产化操作系统及离线环境中完成依赖适配与完整交付。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sheet-section" aria-labelledby="sec-awards">
+        <div class="sheet-section-head">
+          <h2 id="sec-awards">算法竞赛荣誉</h2>
+          <span>ICPC × CCPC · 队名「必须开辟的通路」</span>
+        </div>
+        <table class="award-table">
+          <tbody>
+            <tr class="is-icpc">
+              <td class="award-date">2026.11</td>
+              <td class="award-name"><strong>辽宁省大学生程序设计竞赛暨 ICPC 国际大学生程序设计竞赛</strong><small>沈阳 · 东北大学 · 首块 ICPC 奖牌</small></td>
+              <td class="award-level">铜奖</td>
+            </tr>
+            <tr>
+              <td class="award-date">2026.05</td>
+              <td class="award-name"><strong>中国大学生程序设计竞赛（CCPC）全国邀请赛（福州）</strong><small>福州大学</small></td>
+              <td class="award-level">铜奖</td>
+            </tr>
+            <tr>
+              <td class="award-date">2026.05</td>
+              <td class="award-name"><strong>第二十届 CCPC 东北地区大学生程序设计竞赛</strong><small>中国 · 长春</small></td>
+              <td class="award-level">铜牌</td>
+            </tr>
+            <tr>
+              <td class="award-date">2025.11</td>
+              <td class="award-name"><strong>第六届辽宁省大学生程序设计竞赛</strong><small>东北大学</small></td>
+              <td class="award-level">铜奖</td>
+            </tr>
+            <tr>
+              <td class="award-date">2024.11</td>
+              <td class="award-name"><strong>第五届辽宁省大学生程序设计竞赛</strong><small>大连理工大学</small></td>
+              <td class="award-level">铜奖</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="sheet-section" aria-labelledby="sec-caps">
+        <div class="sheet-section-head">
+          <h2 id="sec-caps">核心工程能力</h2>
+          <span>CAPABILITIES</span>
+        </div>
+        <div class="cap-grid">
+          <div class="cap-item">
+            <h3>后端与业务系统</h3>
+            <p>熟悉 Python / FastAPI、SQLite / SQLAlchemy、Nginx 反向代理与 Linux 生产运维，能够贯通数据、接口、权限与上线发布。</p>
+          </div>
+          <div class="cap-item">
+            <h3>多 Agent 协作与工程验收</h3>
+            <p>擅长需求拆解、架构取舍与多工具协作推进，配合 Playwright 端到端测试与发布契约脚本把关最终体验。</p>
+          </div>
+          <div class="cap-item">
+            <h3>国产化与离线环境适配</h3>
+            <p>具备麒麟 V11、LoongArch 架构及无外网离线打包部署经验，注重尽早暴露环境与依赖兼容性问题。</p>
+          </div>
+          <div class="cap-item">
+            <h3>算法基础与完整交付</h3>
+            <p>长期参与 ICPC / CCPC 算法训练（图论、动态规划、贪心、搜索），同时兼顾文档编写、界面呈现与项目演示交付。</p>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="resume-page-footer">
+    <span>© NineSense · 可使用浏览器打印功能直接保存为单页 A4 PDF</span>
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">陕ICP备2026000266号-2</a>
+  </footer>
+
+  <script>
+    document.getElementById("print-resume")?.addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>

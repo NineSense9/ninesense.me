@@ -4,7 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="给 NineSense 留下一句话，或发送一封仅站长可见的私信。">
-  <meta name="theme-color" content="#f1eee5">
+  <meta name="theme-color" content="#ebe5dc">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ninesense.me/guestbook/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="NineSense">
+  <meta property="og:title" content="留言板 · NineSense">
+  <meta property="og:description" content="给 NineSense 留下一句话，或发送一封仅站长可见的私信。">
+  <meta property="og:url" content="https://ninesense.me/guestbook/">
+  <meta property="og:image" content="https://ninesense.me/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="留言板 · NineSense">
+  <meta name="twitter:description" content="给 NineSense 留下一句话，或发送一封仅站长可见的私信。">
+  <meta name="twitter:image" content="https://ninesense.me/assets/og-cover.jpg">
   <title>留言板 · NineSense</title>
   <link rel="icon" href="/assets/avatar-qq.jpg" type="image/jpeg">
   <link rel="stylesheet" href="./guestbook.css?v=20260723-blur1">
@@ -77,8 +90,8 @@
           </div>
 
           <div class="field content-field">
-            <label for="content">想说的话 <span><b id="content-counter">0</b> / 500</span></label>
-            <textarea id="content" name="content" minlength="2" maxlength="500" rows="7" required aria-describedby="content-error" placeholder="不必正式，写你真正想说的就好。"></textarea>
+            <label for="content">想说的话 <span class="counter-wrap" id="counter-wrap"><b id="content-counter">0</b> / 500</span></label>
+            <textarea id="content" name="content" minlength="2" maxlength="500" rows="7" required aria-describedby="content-error" placeholder="不必正式，写你真正想说的就好。（支持 Ctrl / ⌘ + Enter 快速发送）"></textarea>
             <p class="field-error" id="content-error"></p>
           </div>
 
@@ -88,7 +101,7 @@
           </div>
 
           <button class="submit-button" type="submit">
-            <span>发送这段话</span><span aria-hidden="true">↗</span>
+            <span>发送这段话</span><span class="submit-meta"><small class="submit-shortcut" aria-hidden="true">Ctrl+↵</small><span aria-hidden="true">↗</span></span>
           </button>
           <p class="form-status" id="form-status" aria-live="polite"></p>
         </form>
@@ -102,6 +115,13 @@
           </div>
           <p>只展示已经审核通过的公开留言</p>
         </div>
+        <div class="stream-toolbar">
+          <div class="stream-filters" role="group" aria-label="筛选公开留言">
+            <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">全部公开</button>
+            <button type="button" class="filter-pill" data-filter="replied" aria-pressed="false">含站长回复</button>
+          </div>
+          <span class="stream-count" id="feed-count" aria-live="polite">正在读取…</span>
+        </div>
         <div class="message-feed" id="message-feed" role="list" aria-live="polite" aria-busy="true"></div>
         <button class="load-more" id="load-more" type="button" hidden>继续看看 <span aria-hidden="true">→</span></button>
       </section>
@@ -110,6 +130,7 @@
 
   <footer>
     <span>NINESENSE.ME / GUESTBOOK</span>
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">陕ICP备2026000266号-2</a>
     <span>WORDS STAY A LITTLE LONGER HERE</span>
   </footer>
   <script src="./guestbook.js?v=20260723-blur1" defer></script>

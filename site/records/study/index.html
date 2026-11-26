@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ebe5dc">
   <title>备考记录 · NineSense</title>
   <link rel="icon" href="/assets/avatar-qq.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="./study.css">
-  <script src="./study.js" defer></script>
+  <link rel="stylesheet" href="./study.css?v=20261126">
+  <script src="./study.js?v=20261126" defer></script>
 </head>
 <body>
   <header class="study-topbar">
@@ -44,12 +45,14 @@
     </div>
   </div>
 
-  <nav class="study-nav" aria-label="备考记录视图">
-    <a href="#study-today">今日学习</a>
-    <a href="#study-overview">专注总览</a>
-    <a href="#study-recent">最近 30 天</a>
-    <a href="#study-exams">考研时间表</a>
-  </nav>
+  <div class="study-nav-wrap">
+    <nav class="study-nav" aria-label="备考记录视图">
+      <a href="#study-today" aria-current="true">今日学习</a>
+      <a href="#study-overview">专注总览</a>
+      <a href="#study-recent">最近 30 天</a>
+      <a href="#study-exams">考研时间表</a>
+    </nav>
+  </div>
 
   <p id="study-status" class="sr-only" aria-live="polite">正在读取备考记录</p>
 
@@ -74,11 +77,20 @@
           <div class="overview-summary">
             <p id="all-time-total" class="section-summary all-time-total" aria-live="polite">累计学习时长正在读取</p>
             <p id="month-total" class="section-summary">月度数据正在读取</p>
+            <div class="month-switcher" role="group" aria-label="切换查看月份">
+              <button type="button" id="month-prev" class="month-btn" aria-label="查看上个月">← 上月</button>
+              <span id="month-label" class="month-current-label">—</span>
+              <button type="button" id="month-next" class="month-btn" aria-label="查看下个月" disabled>下月 →</button>
+              <button type="button" id="month-reset" class="month-btn is-reset" hidden>回到本月</button>
+            </div>
           </div>
         </header>
         <div class="overview-layout">
           <div>
-            <h3>每日专注</h3>
+            <div class="chart-head">
+              <h3>每日专注</h3>
+              <p id="focus-detail" class="chart-readout" aria-live="polite">悬停或点击柱条查看当天专注时长</p>
+            </div>
             <div id="focus-trend" class="focus-trend" aria-label="本月每日专注趋势"></div>
           </div>
           <div>
@@ -94,8 +106,20 @@
         <header class="section-heading recent-heading">
           <p class="eyebrow">LAST 30 DAYS / 近况</p>
           <h2 id="recent-title">最近不只是看今天</h2>
-          <p class="section-summary">颜色深浅代表当天专注时长。</p>
+          <p class="section-summary">颜色深浅代表当天专注时长，点击或悬停任意一天可查看分科明细。</p>
         </header>
+        <div class="heatmap-bar">
+          <p id="heatmap-detail" class="heatmap-readout" aria-live="polite">悬停或轻点方格查看该日分科专注记录</p>
+          <div class="heatmap-legend" aria-hidden="true">
+            <span>少</span>
+            <i data-level="0"></i>
+            <i data-level="1"></i>
+            <i data-level="2"></i>
+            <i data-level="3"></i>
+            <i data-level="4"></i>
+            <span>多</span>
+          </div>
+        </div>
         <div id="recent-heatmap" class="recent-heatmap" aria-label="最近 30 天专注热力"></div>
         <section class="public-plan" aria-labelledby="public-plan-title">
           <div class="public-plan-heading"><h3 id="public-plan-title">复习计划</h3><p id="plan-summary">正在读取计划进度</p></div>
@@ -120,6 +144,7 @@
 
   <footer>
     <a href="../">返回更多记录</a>
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">陕ICP备2026000266号-2</a>
     <span>PUBLIC VIEW · READ ONLY</span>
   </footer>
 </body>

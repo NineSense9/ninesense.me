@@ -5,22 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ebe5dc">
   <title>更多记录 · NineSense</title>
   <link rel="icon" href="/assets/avatar-qq.jpg" type="image/jpeg">
-  <link rel="stylesheet" href="./records.css">
+  <link rel="stylesheet" href="./records.css?v=20261126">
 </head>
 <body>
   <header class="records-header">
-    <a href="../">NineSense</a>
-    <span>MORE RECORDS</span>
+    <a class="records-brand" href="../">NineSense</a>
+    <nav aria-label="记录页导航">
+      <a href="../">返回主页</a>
+      <a href="../#competitions">竞赛奖牌</a>
+      <a href="../guestbook/">留言板</a>
+    </nav>
   </header>
+
   <main>
-    <a class="record-entry" href="./study/">
-      <small>STUDY RECORD / 2026</small>
-      <h1>备考记录</h1>
-      <p>每天的计划、专注时间和考研节点。</p>
-      <span>查看记录 →</span>
-    </a>
+    <section class="records-intro">
+      <p class="eyebrow">ARCHIVE INDEX / 更多记录</p>
+      <h1>把过程留成可回看的档案</h1>
+      <p>除了主页的精选项目与算法竞赛，这里收纳持续更新的阶段记录与可打印的个人档案。</p>
+    </section>
+
+    <div class="records-grid">
+      <a class="record-entry is-primary" href="./study/">
+        <div class="record-meta">
+          <small>01 / STUDY RECORD · 2026</small>
+          <span>READ ONLY</span>
+        </div>
+        <h2>备考记录</h2>
+        <p>每天的学习时长、科目分布、月度趋势、最近 30 天专注热力与考研时间节点。</p>
+        <span class="record-cta">查看备考记录&nbsp;&nbsp;→</span>
+      </a>
+
+      <a class="record-entry" href="../resume/">
+        <div class="record-meta">
+          <small>02 / PRINTABLE PROFILE</small>
+          <span>A4 PDF READY</span>
+        </div>
+        <h2>个人档案总览</h2>
+        <p>工程项目交付、ICPC × CCPC 竞赛奖牌与核心能力的一页式整理，支持浏览器一键导出 PDF。</p>
+        <span class="record-cta">打开个人档案&nbsp;&nbsp;→</span>
+      </a>
+    </div>
   </main>
+
+  <footer class="records-footer">
+    <span>NINESENSE.ME · MORE RECORDS</span>
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">陕ICP备2026000266号-2</a>
+  </footer>
 </body>
 </html>

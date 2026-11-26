@@ -48,8 +48,16 @@ test("owner records study progress and public page stays read only", async ({ pa
   await page.goto("/records/study/");
   await expect(page.getByRole("heading", { name: "备考这件事 一天一天记录" })).toBeVisible();
   await expect(page.getByText("正在专注 408", { exact: true })).toBeVisible();
-  await expect(page.locator("#study-today").getByText("数据结构复盘", { exact: true })).toBeVisible();
+  await expect(page.locator("#today-subjects").getByText("408", { exact: true })).toBeVisible();
+  await expect(page.locator("#study-today").getByText("数据结构复盘", { exact: true })).toHaveCount(0);
   await expect(page.getByRole("button", { name: /新增|修改|删除|开始专注/ })).toHaveCount(0);
+
+  const initialMonthLabel = await page.locator("#month-label").textContent();
+  await page.locator("#month-prev").click();
+  await expect(page.locator("#month-label")).not.toHaveText(initialMonthLabel || "");
+  await expect(page.locator("#month-reset")).toBeVisible();
+  await page.locator("#month-reset").click();
+  await expect(page.locator("#month-label")).toHaveText(initialMonthLabel || "");
 
   await page.goto("/admin/study");
   await page.getByRole("button", { name: "放弃本次", exact: true }).click();
