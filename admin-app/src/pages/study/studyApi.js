@@ -4,6 +4,12 @@ export const getPlan = (planId) => api(`/api/admin/study/plan${planId ? `?plan_i
 export const updatePlanItem = (id, completed) => api(`/api/admin/study/plan/items/${encodeURIComponent(id)}`, {
   method: "PATCH", body: JSON.stringify({ completed })
 });
+export const updateSprintPaper = (id, payload) => api(`/api/admin/study/plan/papers/${encodeURIComponent(id)}`, {
+  method: "PATCH", body: JSON.stringify(payload)
+});
+export const updateSprintDayNotes = (date, notes) => api(`/api/admin/study/plan/days/${encodeURIComponent(date)}/notes`, {
+  method: "PATCH", body: JSON.stringify({ notes })
+});
 
 
 export const getToday = date => api(`/api/admin/study/days/${date}`);

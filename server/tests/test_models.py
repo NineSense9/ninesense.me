@@ -18,6 +18,9 @@ def test_application_models_register_all_tables():
         "study_tasks",
         "focus_timers",
         "focus_sessions",
+        "study_plan_checks",
+        "study_sprint_papers",
+        "study_sprint_day_notes",
         "exam_events",
     }
 

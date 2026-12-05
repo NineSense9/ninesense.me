@@ -1,0 +1,1301 @@
+{
+  "id": "final-sprint-202612",
+  "title": "2027 考研 (22408) 最后 13 天最终冲刺计划",
+  "subtitle": "冲刺周期：2026年12月06日 – 12月18日（初试：12月19–20日）",
+  "start_date": "2026-12-06",
+  "end_date": "2026-12-18",
+  "exam_date_label": "2026年12月19–20日",
+  "note": "战略定位：保 408 地板、稳数二算力、速拿政治大题与英语模板高性价比分。A/B 日交替模考，21:00 后绝对禁碰数学，稳住睡眠。",
+  "guidelines": [
+    "严禁每天数二 + 408 双整卷：坚持 A/B 日交替，复盘消化错题的收益远高于走马观花刷卷。",
+    "晚上 21:00 后绝对禁碰数学：20:30 后只背肖四、看错题、背英语模板，切断失眠与焦虑死循环。",
+    "政治不另学万能模板，直接拿肖四当模板背：前两套滚瓜烂熟，后两套背核心采分词条。",
+    "12月11日唯一一套英语二必须全真跑完作文：重点测试时间配速与模板硬套流畅度。"
+  ],
+  "score_targets": [
+    {
+      "key": "politics",
+      "label": "政治 (101)",
+      "full_score": 100,
+      "target_score": 62,
+      "floor_score": 60,
+      "mock_note": "选择稳 35 + 京区肖四大题 28–30 = 稳守 63–65+"
+    },
+    {
+      "key": "english",
+      "label": "英语二 (204)",
+      "full_score": 100,
+      "target_score": 72,
+      "floor_score": 68,
+      "mock_note": "12月11日 2025 真题全真模考成绩"
+    },
+    {
+      "key": "math",
+      "label": "数学二 (302)",
+      "full_score": 150,
+      "target_score": 105,
+      "floor_score": 100,
+      "mock_note": "6 套全真整卷模考均分"
+    },
+    {
+      "key": "408",
+      "label": "计算机 408",
+      "full_score": 150,
+      "target_score": 115,
+      "floor_score": 112,
+      "mock_note": "2022–2025 近四年真题均分"
+    }
+  ],
+  "schedule_summary": "每日有效学习约 10.2 小时高效专注，比盲目熬夜双套卷更稳、更抗焦虑，确保 13 天全程满血交付。",
+  "schedule_template": [
+    {
+      "time": "08:00 – 08:40",
+      "hours": 0.67,
+      "day_a": "文科晨背：6–8号背英语作文模板；9号起狂背肖四大题",
+      "day_b": "同左（早起直接背诵，激活记忆曲线）",
+      "rhythm": "考前大脑唤醒",
+      "red_line": "直接开背，不刷手机"
+    },
+    {
+      "time": "08:45 – 11:45",
+      "hours": 3,
+      "day_a": "数学二 3 小时全真模考（严格卡表、不翻书、涂/写规范）",
+      "day_b": "数二深度复盘：只啃前一天错题与卡壳大题，白纸从头算到底",
+      "rhythm": "对齐 20 号上午数二",
+      "red_line": "B 日严禁只用眼睛看解析"
+    },
+    {
+      "time": "11:45 – 14:00",
+      "hours": 0,
+      "day_a": "午饭 + 午休（必须睡 30–40 分钟）",
+      "day_b": "同左",
+      "rhythm": "午间精力恢复",
+      "red_line": "不带焦虑刷考研群/论坛"
+    },
+    {
+      "time": "14:00 – 17:00",
+      "hours": 3,
+      "day_a": "1.5h 复盘昨天 408 真题（手算计组/OS 大题）+ 1.5h 政治（刷肖八/肖四选择 + 背肖四大题）",
+      "day_b": "下午 3 小时全真模考：7/9/13/15 号做 408 真题；11 号做 2025 英语二",
+      "rhythm": "对齐 19/20 号下午场",
+      "red_line": "408 重点抓 2018+ 跨章节综合题"
+    },
+    {
+      "time": "17:00 – 18:30",
+      "hours": 0,
+      "day_a": "晚饭 + 适当散步/拉伸",
+      "day_b": "同左",
+      "rhythm": "换脑放松",
+      "red_line": "避免边吃饭边死磕难题"
+    },
+    {
+      "time": "18:30 – 20:30",
+      "hours": 2,
+      "day_a": "1h 批改当天数二卷子并标错题 + 1h 英语模板默写 / 政治错题",
+      "day_b": "1h 批改下午 408/英二卷子 + 1h 政治选择与错题整理",
+      "rhythm": "当日清账复盘",
+      "red_line": "20:30 前收尾所有数理/专业课"
+    },
+    {
+      "time": "20:30 – 22:00",
+      "hours": 1.5,
+      "day_a": "纯文科降温：滚动背诵肖四大题、小程序刷政治错题",
+      "day_b": "同左（彻底脱离数理推导，防止神经亢奋失眠）",
+      "rhythm": "睡前神经降温",
+      "red_line": "【绝对铁律】21:00 后禁碰数学！"
+    },
+    {
+      "time": "22:30 – 23:30",
+      "hours": 0,
+      "day_a": "洗漱、彻底断网、最晚 23:30 前入睡",
+      "day_b": "同左（12月18日提前至 22:30 强制关机睡觉）",
+      "rhythm": "睡眠保障",
+      "red_line": "保证 7.5 小时以上睡眠以防算力暴跌"
+    }
+  ],
+  "english_pacing_note": "12月11日下午 14:00 – 17:00 全卷完整跑通；12月12日复盘仅限 30–40 分钟：只看阅读错因与模板生硬处，不逐句精翻。",
+  "english_pacing": [
+    {
+      "step": "第 1 步",
+      "module": "大小作文（小作文 + 图表大作文）",
+      "full_score": 25,
+      "minutes": 45,
+      "floor_score": 16,
+      "tips": "头脑最清醒时直接落笔！实战演练「看图表→拆数据→硬套模板」全流程，绝不跳过"
+    },
+    {
+      "step": "第 2 步",
+      "module": "传统阅读（4 篇 Text 1–4）",
+      "full_score": 40,
+      "minutes": 70,
+      "floor_score": 32,
+      "tips": "每篇控制在 15–18 分钟，警惕「偷换概念 / 过度推断」命题陷阱"
+    },
+    {
+      "step": "第 3 步",
+      "module": "新题型 + 英译汉翻译",
+      "full_score": 25,
+      "minutes": 40,
+      "floor_score": 18,
+      "tips": "新题型保 8–10 分；翻译重点保证中文语序通顺、拆分长难句修饰语"
+    },
+    {
+      "step": "第 4 步",
+      "module": "完形填空（20 题）",
+      "full_score": 10,
+      "minutes": 15,
+      "floor_score": 6,
+      "tips": "放最后兜底，不卡单空、凭语感与上下文逻辑快速推进"
+    },
+    {
+      "step": "第 5 步",
+      "module": "机动缓冲 + 涂卡核查",
+      "full_score": 0,
+      "minutes": 10,
+      "floor_score": 0,
+      "tips": "核对答题卡题号对齐、检查作文拼写与基本语法错误"
+    }
+  ],
+  "papers": [
+    {
+      "id": "math-1",
+      "category": "math",
+      "label": "数二 #1",
+      "planned_date": "2026-12-06",
+      "default_name": "",
+      "name_editable": true,
+      "part1_label": "选填(80)",
+      "part1_max": 80,
+      "part2_label": "解答(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 105,
+      "notes_placeholder": "核心错题 / 卡壳题型记录"
+    },
+    {
+      "id": "math-2",
+      "category": "math",
+      "label": "数二 #2",
+      "planned_date": "2026-12-08",
+      "default_name": "",
+      "name_editable": true,
+      "part1_label": "选填(80)",
+      "part1_max": 80,
+      "part2_label": "解答(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 105,
+      "notes_placeholder": "核心错题 / 卡壳题型记录"
+    },
+    {
+      "id": "math-3",
+      "category": "math",
+      "label": "数二 #3",
+      "planned_date": "2026-12-10",
+      "default_name": "",
+      "name_editable": true,
+      "part1_label": "选填(80)",
+      "part1_max": 80,
+      "part2_label": "解答(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 105,
+      "notes_placeholder": "核心错题 / 卡壳题型记录"
+    },
+    {
+      "id": "math-4",
+      "category": "math",
+      "label": "数二 #4",
+      "planned_date": "2026-12-12",
+      "default_name": "",
+      "name_editable": true,
+      "part1_label": "选填(80)",
+      "part1_max": 80,
+      "part2_label": "解答(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 105,
+      "notes_placeholder": "核心错题 / 卡壳题型记录"
+    },
+    {
+      "id": "math-5",
+      "category": "math",
+      "label": "数二 #5",
+      "planned_date": "2026-12-14",
+      "default_name": "",
+      "name_editable": true,
+      "part1_label": "选填(80)",
+      "part1_max": 80,
+      "part2_label": "解答(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 105,
+      "notes_placeholder": "核心错题 / 卡壳题型记录"
+    },
+    {
+      "id": "math-6",
+      "category": "math",
+      "label": "数二 #6",
+      "planned_date": "2026-12-16",
+      "default_name": "",
+      "name_editable": true,
+      "part1_label": "选填(80)",
+      "part1_max": 80,
+      "part2_label": "解答(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 105,
+      "notes_placeholder": "封卷模考错题 / 计算细节记录"
+    },
+    {
+      "id": "cs408-1",
+      "category": "408",
+      "label": "408 #1",
+      "planned_date": "2026-12-07",
+      "default_name": "2022年 408 真题",
+      "name_editable": false,
+      "part1_label": "选择题(80)",
+      "part1_max": 80,
+      "part2_label": "综合大题(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 115,
+      "notes_placeholder": "薄弱模块（计组/OS/计网/DS）"
+    },
+    {
+      "id": "cs408-2",
+      "category": "408",
+      "label": "408 #2",
+      "planned_date": "2026-12-09",
+      "default_name": "2023年 408 真题",
+      "name_editable": false,
+      "part1_label": "选择题(80)",
+      "part1_max": 80,
+      "part2_label": "综合大题(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 115,
+      "notes_placeholder": "薄弱模块（计组/OS/计网/DS）"
+    },
+    {
+      "id": "cs408-3",
+      "category": "408",
+      "label": "408 #3",
+      "planned_date": "2026-12-13",
+      "default_name": "2024年 408 真题",
+      "name_editable": false,
+      "part1_label": "选择题(80)",
+      "part1_max": 80,
+      "part2_label": "综合大题(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 115,
+      "notes_placeholder": "薄弱模块（计组/OS/计网/DS）"
+    },
+    {
+      "id": "cs408-4",
+      "category": "408",
+      "label": "408 #4",
+      "planned_date": "2026-12-15",
+      "default_name": "2025年 408 真题",
+      "name_editable": false,
+      "part1_label": "选择题(80)",
+      "part1_max": 80,
+      "part2_label": "综合大题(70)",
+      "part2_max": 70,
+      "full_score": 150,
+      "target_score": 115,
+      "notes_placeholder": "重点复盘虚拟存储/Cache/流水线跨章节题"
+    },
+    {
+      "id": "eng2-1",
+      "category": "english",
+      "label": "英二 #1",
+      "planned_date": "2026-12-11",
+      "default_name": "2025年 英语二真题",
+      "name_editable": false,
+      "part1_label": "客观题(60)",
+      "part1_max": 60,
+      "part2_label": "翻译+作文估分(40)",
+      "part2_max": 40,
+      "full_score": 100,
+      "target_score": 72,
+      "notes_placeholder": "配速偏差与作文模板套用复盘"
+    },
+    {
+      "id": "xiao8-1",
+      "category": "xiao8",
+      "label": "肖八 剩余第1套",
+      "planned_date": "2026-12-06",
+      "stage": "清库存",
+      "default_name": "肖八 剩余第1套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 35,
+      "essay_required": false,
+      "essay_rule": "不背（只刷选择）",
+      "notes_placeholder": "高频错题考点笔记"
+    },
+    {
+      "id": "xiao8-2",
+      "category": "xiao8",
+      "label": "肖八 剩余第2套",
+      "planned_date": "2026-12-06",
+      "stage": "清库存",
+      "default_name": "肖八 剩余第2套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 35,
+      "essay_required": false,
+      "essay_rule": "不背（只刷选择）",
+      "notes_placeholder": "高频错题考点笔记"
+    },
+    {
+      "id": "xiao8-3",
+      "category": "xiao8",
+      "label": "肖八 剩余第3套",
+      "planned_date": "2026-12-07",
+      "stage": "清库存",
+      "default_name": "肖八 剩余第3套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 35,
+      "essay_required": false,
+      "essay_rule": "不背（只刷选择）",
+      "notes_placeholder": "高频错题考点笔记"
+    },
+    {
+      "id": "xiao8-4",
+      "category": "xiao8",
+      "label": "肖八 剩余第4套",
+      "planned_date": "2026-12-07",
+      "stage": "清库存",
+      "default_name": "肖八 剩余第4套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 35,
+      "essay_required": false,
+      "essay_rule": "不背（只刷选择）",
+      "notes_placeholder": "高频错题考点笔记"
+    },
+    {
+      "id": "xiao8-5",
+      "category": "xiao8",
+      "label": "肖八 剩余第5套",
+      "planned_date": "2026-12-08",
+      "stage": "清库存",
+      "default_name": "肖八 剩余第5套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 35,
+      "essay_required": false,
+      "essay_rule": "不背（只刷选择）",
+      "notes_placeholder": "高频错题考点笔记"
+    },
+    {
+      "id": "xiao8-6",
+      "category": "xiao8",
+      "label": "肖八 剩余第6套",
+      "planned_date": "2026-12-08",
+      "stage": "清库存",
+      "default_name": "肖八 剩余第6套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 35,
+      "essay_required": false,
+      "essay_rule": "不背（只刷选择）",
+      "notes_placeholder": "高频错题考点笔记"
+    },
+    {
+      "id": "xiao4-1",
+      "category": "xiao4",
+      "label": "肖四 第 1 套",
+      "planned_date": "2026-12-09",
+      "stage": "核心冲刺",
+      "default_name": "肖四 第 1 套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 36,
+      "essay_required": true,
+      "essay_rule": "★★★★★ 滚瓜烂熟",
+      "notes_placeholder": "高频错题考点与大题采分点笔记"
+    },
+    {
+      "id": "xiao4-2",
+      "category": "xiao4",
+      "label": "肖四 第 2 套",
+      "planned_date": "2026-12-10",
+      "stage": "核心冲刺",
+      "default_name": "肖四 第 2 套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 36,
+      "essay_required": true,
+      "essay_rule": "★★★★★ 滚瓜烂熟",
+      "notes_placeholder": "高频错题考点与大题采分点笔记"
+    },
+    {
+      "id": "xiao4-3",
+      "category": "xiao4",
+      "label": "肖四 第 3 套",
+      "planned_date": "2026-12-11",
+      "stage": "核心冲刺",
+      "default_name": "肖四 第 3 套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 36,
+      "essay_required": true,
+      "essay_rule": "★★★☆ 背核心词条",
+      "notes_placeholder": "高频错题考点与大题采分点笔记"
+    },
+    {
+      "id": "xiao4-4",
+      "category": "xiao4",
+      "label": "肖四 第 4 套",
+      "planned_date": "2026-12-12",
+      "stage": "核心冲刺",
+      "default_name": "肖四 第 4 套",
+      "name_editable": false,
+      "part1_label": "选择题(50)",
+      "part1_max": 50,
+      "part2_label": null,
+      "part2_max": 0,
+      "full_score": 50,
+      "target_score": 36,
+      "essay_required": true,
+      "essay_rule": "★★★☆ 背核心词条",
+      "notes_placeholder": "高频错题考点与大题采分点笔记"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "phase": "第一阶段：清库存·定模板",
+      "day_type": "A日 (数二模考)",
+      "day_tag": "A",
+      "note": "第一阶段开局：上午全真卡表稳住数二算力，下午清 408 错题与肖八选择，锁定英语作文模板；21:00 后绝对停碰数学。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "A日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-06-morning",
+              "title": "上午核心：数二整卷 1（3h 全真卡表，不翻书）",
+              "description": "严格对齐 20 号上午考场生物钟，不翻书、规范演算；晚间 18:30–19:30 批改并标记错题，不把难题拖过 21:00。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-06-afternoon",
+              "title": "下午核心：1.5h 408 错题复盘 + 1.5h 政治刷题",
+              "description": "复盘既有 408 错题薄弱点（重点关注计组/OS 综合大题），随后集中刷完当日政治选择库存。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "早晚背诵与碎片消化",
+          "items": [
+            {
+              "id": "sprint-2026-12-06-politics",
+              "title": "政治专项：肖八选择 2 套（大题不看）+ 错题考点过一遍",
+              "description": "完成肖八剩余第 1–2 套选择题并过一遍错题对应考点，大题直接跳过不浪费时间。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-06-english",
+              "title": "英语专项：锁定 1 套小作文 + 1 套图表大作文模板并开背",
+              "description": "定稿即止，不再横向对比新模板；晨读与晚间直接开始高频句型背诵。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-06-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "20:30 后仅做纯文科降温（背模板 / 过政治错题），彻底脱离数理推导，保证 7.5 小时以上睡眠。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "周一",
+      "phase": "第一阶段：清库存·定模板",
+      "day_type": "B日 (408模考)",
+      "day_tag": "B",
+      "note": "B日严禁只用眼睛看数学解析：上午白纸重算到底，下午全真拿下 2022 年 408 真题。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "B日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-07-morning",
+              "title": "上午核心：复盘数二 1（错题盖住解析白纸重算到底）",
+              "description": "只啃前一天错题与卡壳大题，盖住答案白纸重算到得出最终数值，不走马观花。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-07-afternoon",
+              "title": "下午核心：408 真题 1（2022年，3h 全真卡表）",
+              "description": "对齐下午场节奏，重点抓跨章节综合题；晚间 18:30–19:30 完成批改与薄弱模块标记。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "早晚背诵与碎片消化",
+          "items": [
+            {
+              "id": "sprint-2026-12-07-politics",
+              "title": "政治专项：肖八选择 2 套 + 错题考点巩固",
+              "description": "完成肖八剩余第 3–4 套选择题并巩固错题考点。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-07-english",
+              "title": "英语专项：继续背诵英语大小作文核心句型",
+              "description": "强化小作文格式句与图表大作文数据描述、原因分析及收尾段衔接句。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-07-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "20:30 收尾数理与 408 批改，晚间纯文科降温，稳住睡眠节律。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "weekday": "周二",
+      "phase": "第一阶段：清库存·定模板",
+      "day_type": "A日 (数二模考)",
+      "day_tag": "A",
+      "note": "第一阶段收尾日：肖八选择正式清零，小作文模板过默写关，为明天肖四开背腾出全部火力。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "A日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-08-morning",
+              "title": "上午核心：数二整卷 2（3h 全真卡表）",
+              "description": "保持 3 小时连续运算耐力，记录超时题型与计算失误点。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-08-afternoon",
+              "title": "下午核心：1.5h 复盘 408(2022) + 1.5h 政治清尾",
+              "description": "手算复盘 2022 年 408 计组与 OS 大题步骤，下午同步把肖八最后两套收尾。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "早晚背诵与碎片消化",
+          "items": [
+            {
+              "id": "sprint-2026-12-08-politics",
+              "title": "政治专项：肖八选择最后 2 套（正式清零！）",
+              "description": "完成肖八剩余第 5–6 套选择并整理高频错点，第一阶段肖八库存正式清零。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-08-english",
+              "title": "英语专项：默写英语小作文模板，检查拼写与格式",
+              "description": "脱稿默写完整小作文框架，逐词核查称呼、落款、高频拼写与标点。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-08-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "20:30 后仅做模板核对与政治错题巩固，23:30 前关灯入睡。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "周三",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "B日 (408模考)",
+      "day_tag": "B",
+      "note": "正式切入第二阶段：今日起晨读直接狂背肖四大题（套一），下午拿下 2023 年 408 真题。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "B日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-09-morning",
+              "title": "上午核心：复盘数二 2（集中补漏公式与大题套路）",
+              "description": "针对数二 #2 暴露的公式遗忘与大题卡壳步骤，集中补漏并白纸独立重算。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-09-afternoon",
+              "title": "下午核心：408 真题 2（2023年，3h 全真卡表）",
+              "description": "3 小时全真完成 2023 年 408 真题，晚间及时批改并归类四科失分点。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "肖四主攻 + 模板默写",
+          "items": [
+            {
+              "id": "sprint-2026-12-09-politics",
+              "title": "政治专项：肖四选择第 1 套 + 肖四大题开背（套一）",
+              "description": "直接拿肖四当大题模板背，套一须按「★★★★★ 滚瓜烂熟」标准启动。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-09-english",
+              "title": "英语专项：默写英语图表大作文模板",
+              "description": "脱稿默写图表描述、趋势对比、原因分析与展望段，杜绝低级拼写失误。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-09-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "睡前用肖四大题套一滚动复背降温，保证充足睡眠。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "A日 (数二模考)",
+      "day_tag": "A",
+      "note": "数二整卷过半 + 英语大小作文合卷默写，为明天唯一一套 2025 英语二真题做好配速热身。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "A日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-10-morning",
+              "title": "上午核心：数二整卷 3（3h 全真卡表）",
+              "description": "严格计时完成第 3 套数二整卷，训练选填提速与大题取舍节奏。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-10-afternoon",
+              "title": "下午核心：1.5h 复盘 408(2023) + 1.5h 政治",
+              "description": "手算复盘 2023 年 408 错题与综合题话术，随后集中攻克肖四。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "肖四滚熟 + 考前合卷默写",
+          "items": [
+            {
+              "id": "sprint-2026-12-10-politics",
+              "title": "政治专项：肖四选择第 2 套 + 肖四大题（套一滚熟）",
+              "description": "做完肖四第 2 套选择并核查错因，确保套一大题能脱稿顺出核心论点与采分句。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-10-english",
+              "title": "英语专项：英语大小作文合卷默写（备战明日真题）",
+              "description": "限时连续默写大小作文各一篇，核对书写速度与结构衔接。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-10-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "20:30 后只背肖四与过英语错词，绝不深夜补算数学大题。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "weekday": "周五",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "B日 (英二唯一真题)",
+      "day_tag": "E",
+      "note": "关键演练日：下午唯一一套 2025 英语二真题必须全真跑完大小作文，严格执行 45/70/40/15/10 五步配速！",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "B日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-11-morning",
+              "title": "上午核心：复盘数二 3（重算卡壳计算大题）",
+              "description": "针对数二 #3 中卡壳的计算大题盖住答案从头手算到底，确保下次同类题一次算对。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-11-afternoon",
+              "title": "下午核心：英语二真题 2025年（唯一一套，含作文全流程 3h 卡表）",
+              "description": "严格按「作文45分→阅读70分→新题型+翻译40分→完形15分→缓冲涂卡10分」跑通全卷，绝不跳过作文。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "肖四推进 + 配速校验",
+          "items": [
+            {
+              "id": "sprint-2026-12-11-politics",
+              "title": "政治专项：肖四选择第 3 套 + 肖四大题（套一巩固 + 套二开背）",
+              "description": "刷完肖四第 3 套选择题；快速回背套一防遗忘，正式开背套二核心采分点。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-11-english",
+              "title": "英语专项：实战校验配速与模板套用流畅度",
+              "description": "记录各模块实际耗时偏差，标记作文硬套模板时卡顿的衔接句，明天限时 30–40 分钟集中修补。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-11-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "晚间批改客观题并滚动背诵肖四大题，23:30 前入睡。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "weekday": "周六",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "A日 (数二模考)",
+      "day_tag": "A",
+      "note": "里程碑日：肖四选择题 4 套今日全部清零！英语复盘严控 30–40 分钟，把下午重心砸给政治攻坚。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "A日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-12-morning",
+              "title": "上午核心：数二整卷 4（3h 全真卡表）",
+              "description": "完成第 4 套数二整卷全真模拟，继续稳定 105+ 目标手感。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-12-afternoon",
+              "title": "下午核心：0.5h 复盘英二真题 + 2.5h 政治攻坚",
+              "description": "英二复盘限时 30–40 分钟不逐句精翻；其余 2.5 小时全力清掉肖四选择第 4 套并猛攻大题套二。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "肖四选择清零 + 精准修补",
+          "items": [
+            {
+              "id": "sprint-2026-12-12-politics",
+              "title": "政治专项：肖四选择第 4 套（清零！）+ 肖四大题（套二）",
+              "description": "肖四全部 4 套选择今日清零，同步把大题套二背到核心条理张口就来。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-12-english",
+              "title": "英语专项：复盘昨日阅读错题逻辑与作文模板衔接",
+              "description": "只看阅读错因（偷换概念/过度推断）与昨日作文模板生硬处，顺手微调定稿。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-12-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "晚间只背肖四大题与刷政治错题本，保护睡眠恢复算力。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "周日",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "B日 (408模考)",
+      "day_tag": "B",
+      "note": "政治进入二刷错题 + 套一、二滚熟阶段；下午全真拿下 2024 年 408 真题。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "B日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-13-morning",
+              "title": "上午核心：复盘数二 4（核对易错计算细节）",
+              "description": "逐题排查符号、积分限、求导系数与线代秩的易错计算细节，白纸重算到底。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-13-afternoon",
+              "title": "下午核心：408 真题 3（2024年，3h 全真卡表）",
+              "description": "3 小时全真模拟 2024 年 408 真题，重点关注虚拟存储、Cache 与综合大题得分率。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "高频错题二刷 + 套一二滚熟",
+          "items": [
+            {
+              "id": "sprint-2026-12-13-politics",
+              "title": "政治专项：二刷肖八/肖四高频错题 + 肖四大题（套一、二滚熟）",
+              "description": "重点二刷多选高频失分点，检验套一、套二两套核心大题是否已滚瓜烂熟。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-13-english",
+              "title": "英语专项：晚间 15 分钟快速过一眼大小作文模板",
+              "description": "轻量化保温，不占用主科与政治大块时间。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-13-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "20:30 结束 408 批改，睡前只做纯文科背诵与错题回看。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "A日 (数二模考)",
+      "day_tag": "A",
+      "note": "倒数第 5 天：上午数二 #5 全真卡表，肖四大题切入套三核心词条。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "A日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-14-morning",
+              "title": "上午核心：数二整卷 5（3h 全真卡表）",
+              "description": "第 5 套全真模考，检验前期复盘对线代、微分方程与重积分算力的提升。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-14-afternoon",
+              "title": "下午核心：1.5h 复盘 408(2024) + 1.5h 政治",
+              "description": "手算复盘 2024 年 408 综合大题答题要点，下午同步推进政治错题与套三。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "错题二刷 + 套三词条 + 语感维持",
+          "items": [
+            {
+              "id": "sprint-2026-12-14-politics",
+              "title": "政治专项：二刷政治错题 + 肖四大题（套三核心词条）",
+              "description": "套三不求逐字死背，精准抓取核心采分词条与答法切入点。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-14-english",
+              "title": "英语专项：保持语感，浏览高频图表描述替换词",
+              "description": "快速过一遍上升/下降/占比/对比类高频替换表达，防作文词汇重复。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-14-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "严格执行 21:00 数学禁令，睡前滚动回背肖四采分点。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "周二",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "B日 (408模考)",
+      "day_tag": "B",
+      "note": "408 压轴真题日：下午全真完成 2025 年 408 真题，肖四套四核心词条收口。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "B日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-15-morning",
+              "title": "上午核心：复盘数二 5（重点过线代/微分方程/二重积分）",
+              "description": "把数二高频拿分大块（线代、微分方程、二重积分）错题彻底清零并白纸重算。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-15-afternoon",
+              "title": "下午核心：408 真题 4（2025年，3h 全真卡表）",
+              "description": "近四年压轴真题全真模考，检验 115+ 冲刺地板与跨章节综合大题作答规范。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "套四词条收尾 + 小作文抽查",
+          "items": [
+            {
+              "id": "sprint-2026-12-15-politics",
+              "title": "政治专项：二刷政治错题 + 肖四大题（套四核心词条）",
+              "description": "完成肖四全四套大题第一轮覆盖，整理跨套卷重合考点。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-15-english",
+              "title": "英语专项：抽查默写小作文常见功能句",
+              "description": "抽查建议信、邀请信、通知、道歉信、推荐信等高频开头与结尾功能句。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-15-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "20:30 收尾 408 批改，晚间纯文科复习，保证 7.5 小时以上睡眠。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "周三",
+      "phase": "第二阶段：肖四狂背·隔天全真",
+      "day_type": "A日 (数二封卷)",
+      "day_tag": "A",
+      "note": "最后一套新卷！上午完成数二封卷模考，明天正式进入停新卷纯保温阶段。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "A日 · 上午 08:30–11:45 / 下午 14:00–17:00",
+          "items": [
+            {
+              "id": "sprint-2026-12-16-morning",
+              "title": "上午核心：数二整卷 6（封卷模考，3h 卡表）",
+              "description": "最后一套数二整卷封卷演练，按真实考场节奏稳打稳扎，考后晚间批改标错。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-16-afternoon",
+              "title": "下午核心：1.5h 复盘 408(2025) + 1.5h 政治",
+              "description": "吃透 2025 年 408 综合大题与易混选择题，下午后半段专注肖四全四套串联。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "全四套框架串联 + 完整默写",
+          "items": [
+            {
+              "id": "sprint-2026-12-16-politics",
+              "title": "政治专项：肖四全四套大题框架串联背诵",
+              "description": "按马原/毛中特/史纲/思修/当代分模块串联四套大题，做到看到设问能立刻定位模板。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-16-english",
+              "title": "英语专项：完整默写英语大小作文模板防手生",
+              "description": "完整书写一遍大小作文模板，保持手写节奏与卷面整洁度。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-16-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "封卷后不纠结单题偏难怪，20:30 起纯文科收心入睡。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "周四",
+      "phase": "第三阶段：停新卷·纯保温",
+      "day_type": "保温收口日",
+      "day_tag": "R",
+      "note": "第三阶段开启：坚决停新卷！只做复盘收口、过易忘细节、默写肖四关键词与保持手感。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "保温收口 · 不再开任何新整卷",
+          "items": [
+            {
+              "id": "sprint-2026-12-17-morning",
+              "title": "上午核心：复盘数二 6 + 过核心公式与错题本（停新卷）",
+              "description": "清完数二封卷错题，系统过一遍高数与线代核心公式、泰勒展开与积分常用技巧。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-17-afternoon",
+              "title": "下午核心：过 408 易忘细节（计组/OS 综合大题答题话术）",
+              "description": "重点过 Cache 地址映射、虚拟存储页表、流水线冲突、PV 信号量与计网协议字段细节。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "关键词默写 + 错题回望",
+          "items": [
+            {
+              "id": "sprint-2026-12-17-politics",
+              "title": "政治专项：狂背肖四大题（前两套默写关键词）+ 过选择错题",
+              "description": "前两套默写核心采分关键词句，把肖八/肖四高频错题再过最后一遍。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-17-english",
+              "title": "英语专项：回顾 2025 真题错题与翻译语序",
+              "description": "快速复看 12.11 真题标记的阅读错题逻辑与长难句中文翻译拆分技巧。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "睡前神经降温与睡眠底线",
+          "items": [
+            {
+              "id": "sprint-2026-12-17-stop-math",
+              "title": "21:00 后绝对停碰数学，23:30 前入睡",
+              "description": "彻底放缓节奏，保证考前倒数第二晚高质量睡眠。",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "phase": "第三阶段：停新卷·纯保温",
+      "day_type": "考前调整日",
+      "day_tag": "R",
+      "note": "考前最后一天：不动笔硬算难题！看考场、过一遍核心模板与肖四采分点，准备证件文具，22:30 强制关机睡觉。",
+      "groups": [
+        {
+          "key": "core",
+          "label": "核心主科（数二 / 408 / 英二）",
+          "source": "考前轻松保温 + 踩点看考场",
+          "items": [
+            {
+              "id": "sprint-2026-12-18-morning",
+              "title": "上午核心：翻看数二错题本与基础公式（不动笔硬算难题）",
+              "description": "只看思路和基础公式维持信心，绝不碰陌生难题影响考前心态。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-18-afternoon",
+              "title": "下午核心：踩点看考场 + 默写英语大小作文模板各一遍",
+              "description": "确认考场路线、教室位置与午休安排；回到自习位各默写一遍大小作文模板定心。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "liberal",
+          "label": "政治 & 英语专项",
+          "source": "考前收心 + 证件文具清单",
+          "items": [
+            {
+              "id": "sprint-2026-12-18-politics",
+              "title": "政治专项：快速过一遍肖四前两套采分点；22:30 强制关机睡觉",
+              "description": "快速过一遍套一、套二采分词条即可合书，不熬夜临时抱佛脚。",
+              "optional": false
+            },
+            {
+              "id": "sprint-2026-12-18-english",
+              "title": "英语专项：准备准考证/证件/文具，彻底放松入睡",
+              "description": "逐项核验准考证（多打一份备用）、身份证、2B 铅笔、黑色签字笔、橡皮与小刀胶棒。",
+              "optional": false
+            }
+          ]
+        },
+        {
+          "key": "discipline",
+          "label": "21:00 停数学守则",
+          "source": "考前夜强制早睡",
+          "items": [
+            {
+              "id": "sprint-2026-12-18-stop-math",
+              "title": "21:00 停碰数学，22:30 强制关机睡觉",
+              "description": "放下一切焦虑，22:30 前彻底断网关机，满血迎接 12 月 19–20 日初试！",
+              "optional": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -62,6 +62,29 @@ test("owner records study progress and public page stays read only", async ({ pa
   await page.goto("/admin/study");
   await page.getByRole("button", { name: "放弃本次", exact: true }).click();
   await expect(page.getByRole("button", { name: "开始专注", exact: true })).toBeVisible();
+
+  await page.goto("/admin/study/plan");
+  await expect(page.getByRole("heading", { name: "2027 考研 (22408) 最后 13 天最终冲刺计划" })).toBeVisible();
+  const firstCheck = page.locator(".plan-checklist input[type='checkbox']").first();
+  await firstCheck.check();
+  await expect(page.locator(".plan-checklist output").first()).toContainText("已保存");
+
+  await page.locator(".sprint-day-notes textarea").fill("数二第一套微分方程卡了十分钟");
+  await page.getByRole("button", { name: "保存备注", exact: true }).click();
+  await expect(page.locator(".sprint-notes-foot output")).toContainText("已保存");
+
+  await page.getByRole("tab", { name: "套卷 & 肖八肖四" }).click();
+  const mathCard = page.locator(".sprint-paper-card").first();
+  await mathCard.locator("select").first().selectOption("已完成");
+  await mathCard.locator("input[type='number']").nth(0).fill("66");
+  await mathCard.locator("input[type='number']").nth(1).fill("44");
+  await mathCard.getByRole("button", { name: /保存/ }).click();
+  await expect(mathCard.locator("output")).toContainText("已保存");
+
+  await page.getByRole("tab", { name: "总控看板" }).click();
+  await expect(page.getByText("110 分")).toBeVisible();
+  await page.getByRole("tab", { name: "作息 & 英二配速" }).click();
+  await expect(page.getByText("【绝对铁律】21:00 后禁碰数学！")).toBeVisible();
 });
 
 
@@ -74,7 +97,7 @@ test("study pages fit desktop tablet and phone widths", async ({ page }) => {
     { width: 320, height: 800 }
   ]) {
     await page.setViewportSize(viewport);
-    for (const path of ["/records/study/", "/admin/study", "/admin/study/schedule", "/admin/study/history", "/admin/study/focus", "/admin/study/exams"]) {
+    for (const path of ["/records/study/", "/admin/study", "/admin/study/plan", "/admin/study/schedule", "/admin/study/history", "/admin/study/focus", "/admin/study/exams"]) {
       await page.goto(path);
       await page.waitForLoadState("networkidle");
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
